@@ -22,7 +22,7 @@ Drive one DC-motor joint to a commanded angle, and stop it safely within one con
 
 | Stage | What | Status |
 |---|---|---|
-| 0 | Learn C (CS50x Weeks 1–5) | Not started |
+| 0 | Warm-up: a kettle simulation in C and Python (separate practice project) | Not started |
 | 0b | Test-first C (Grenning's TDD workshop) | Not started |
 | 1 | DC motor model in C | Not started |
 | 2 | Position controller (PID) | Not started |

@@ -20,7 +20,7 @@ How the parts fit together once finished:
  Stage 7 swaps the motor model for a real motor on a Raspberry Pi Pico 2.
 ```
 
-Total: about 178 hours for the core. The hours are estimates.
+Total: about 142 hours for the core. The hours are estimates.
 
 ## How to work on any stage
 
@@ -41,13 +41,13 @@ Steps 2–4 are called test-driven development. Stage 0b teaches it.
 **What you do:** every piece of work is a ticket (T-xxx) with acceptance criteria. Plan sprints in a GitHub Project board. Merge only through pull requests, each checked against `review-checklist.md`. Ask a friend or an online forum to review some of them.
 **Done when:** every merged change links to a ticket and a completed review list.
 
-## Stage 0: learn C (50 h)
+## Stage 0: kettle warm-up (14 h)
 
-**Goal:** be able to write, compile and debug small C programs.
-**Why:** almost all embedded medical-device software is C. Junior roles often test C and Python at interview.
-**Learn from:** Harvard's CS50x, Weeks 1–5 (C, arrays, algorithms, memory, data structures). Free at cs50.harvard.edu/x. It runs in the browser at cs50.dev, so nothing to install.
-**Done when:** every problem set for Weeks 1–5 passes CS50's checker, `check50`.
-**Key ideas you will need later:** variables and types (`int`, `double`), functions, header files, arrays, pointers, structs.
+**Goal:** get used to every tool this project needs, on a smaller problem, before stage 1.
+**Why:** you're familiar with programming and Python, though rusty; what's new is C and these specific tools. The exercises refresh the basics as they come up. Learning them by writing code against ready-made tests is faster than a general course.
+**Where:** a separate practice project, `~/warmup-kettle`. You simulate an electric kettle and its thermostat in C, then drive, check, measure and report on it from Python. Its README lists seven exercises.
+**Tools it covers:** C structs, pointers, `enum` and `switch`; Unity; CMake shared libraries; gcov and gcovr coverage; ctypes; pytest; NumPy; SciPy `solve_ivp`; python-control `step_info`; matplotlib; a requirements report built from test results.
+**Done when:** all seven exercises pass (`ctest` and `pytest` green) and `python tools/report.py` shows 7 of 7 requirements passing.
 
 ## Stage 0b: learn test-first C (2 h)
 
