@@ -1,0 +1,7 @@
+build/
+.venv/
+__pycache__/
+*.gcda
+*.gcno
+# Private brief for Claude Code (names the target employer)
+CLAUDE.md
