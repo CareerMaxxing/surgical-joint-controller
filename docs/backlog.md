@@ -5,7 +5,7 @@ One ticket per piece of work. A ticket is done only when its acceptance criteria
 | ID | Stage | Ticket | Acceptance criteria | Status |
 |---|---|---|---|---|
 | T-001 | Set-up | Toolchain works | `ctest` passes the 3 clamp tests on your machine | DONE |
-| T-002 | Set-up | Repository on GitHub with CI | The `ci` workflow passes on GitHub | To do |
+| T-002 | Set-up | Repository on GitHub with CI | The `ci` workflow passes on GitHub | DONE |
 | T-010 | 0 | CS50x Weeks 1–5 | Every problem set for Weeks 1–5 passes `check50` | To do |
 | T-011 | 0b | Grenning TDD workshop | Workshop exercise finished test-first | To do |
 | T-020 | 1 | Motor model in C | Steady speed at 1 V within 1% of K·V ÷ (b·R + K²) ≈ 35.8 rad/s; C and Python step responses agree | To do |
